@@ -18,7 +18,7 @@ on:
 env:
   DESTDIR: ./bin
   DOCKER_BUILD_SUMMARY: false
-  GO_VERSION: "1.26" # renovate: go-matrix=0
+  GO_VERSION: "1.27" # renovate: go-matrix=0
 
 jobs:
   lint:
@@ -40,8 +40,8 @@ jobs:
       fail-fast: false
       matrix:
         go:
-          - "1.26" # renovate: go-matrix=0
-          - "1.25" # renovate: go-matrix=1
+          - "1.27" # renovate: go-matrix=0
+          - "1.26" # renovate: go-matrix=1
     steps:
       -
         name: Checkout
